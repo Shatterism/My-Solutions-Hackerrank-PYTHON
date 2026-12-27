@@ -1,0 +1,5 @@
+def miniMaxSum(arr):
+    total = sum(arr)
+    myMin = min(arr)
+    myMax = max(arr)
+    print(total-myMax, total-myMin)
