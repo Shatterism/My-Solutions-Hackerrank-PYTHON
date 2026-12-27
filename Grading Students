@@ -1,0 +1,13 @@
+def gradingStudents(grades):
+    result = []
+    for grade in grades:
+        grader = grade % 5
+        if grade < 38:
+            result.append(grade)
+        else:
+            if grader >= 3:
+                result.append(grade + 5 - grader)
+            else:
+                result.append(grade)
+    return result
+    
