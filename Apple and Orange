@@ -1,0 +1,14 @@
+def countApplesAndOranges(s, t, a, b, apples, oranges):
+    appleCount = 0
+    orangeCount = 0
+    
+    for d in apples:
+        if s <= (a+d) <= t:
+            appleCount += 1
+    
+    for d in oranges:
+        if s <= (b+d) <= t:
+            orangeCount += 1
+            
+    print(appleCount)
+    print(orangeCount)
