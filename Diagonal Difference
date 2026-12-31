@@ -1,0 +1,9 @@
+def diagonalDifference(arr):
+    primSum = 0
+    secSum = 0
+    n = len(arr)
+    for i in range(n):
+        primSum += arr[i][i]
+        secSum += arr[i][n-1-i]
+        
+    return abs(primSum - secSum)
